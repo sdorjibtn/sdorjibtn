@@ -11,6 +11,7 @@ My work combines environmental domain expertise with spatial analysis, statistic
 - Geospatial and spatial analysis
 - Climate change and environmental modelling
 - Ecological and invasive-species modelling
+- Process-based bioclimatic modelling (CLIMEX)
 - Machine learning for environmental applications
 - Environmental risk and decision-support systems
 - Agriculture and biosecurity
