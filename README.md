@@ -4,6 +4,8 @@
 
 I'm based in Brisbane, Australia. I build spatial models and climate datasets for applied problems in agriculture, biosecurity and environmental risk. My work has covered invasive-species risk modelling, high-resolution climate downscaling, agricultural weed management and socio-economic assessment.
 
+I'm especially passionate about platform building: turning models and data into tools people can use, such as [AgriClimateAI](https://github.com/sdorjibtn/AgriClimateAI) and AEIP.
+
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8244--6828-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-8244-6828)
 
 ---
