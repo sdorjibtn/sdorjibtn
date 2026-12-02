@@ -2,9 +2,11 @@
 
 **Agriculture & Environmental reseacher · Geospatial & climate analytics · Ecological modelling · Machine learning · Climate data science**
 
-I'm based in Brisbane, Australia. I build spatial models and climate datasets for applied problems in agriculture, biosecurity and environmental risk. My work has covered invasive-species risk modelling, high-resolution climate downscaling, agricultural weed management and socio-economic assessment.
+I’m an interdisciplinary researcher from Bhutan with a PhD from the University of Queensland. I use spatial modelling, climate data, and software to tackle practical challenges in agriculture and the environment.
 
-I'm especially passionate about platform building: turning models and data into tools people can use, such as [AgriClimateAI](https://github.com/sdorjibtn/AgriClimateAI) and AEIP.
+My work includes developing 250 m climate projections for Bhutan, analysing how projected changes in temperature and rainfall vary across mountainous terrain, and building reproducible workflows for climate and spatial analysis.
+
+I am passionate about turning research methods into software that others can adapt to their own data and questions. This GitHub is where I share my code and workflows, primarily in R and Python.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8244--6828-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-8244-6828)
 
