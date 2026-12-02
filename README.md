@@ -1,6 +1,6 @@
 # Hi, I'm Sangay Dorji, PhD
 
-**Agriculture & Environmental scientist · Geospatial & climate analytics · Ecological modelling · Machine learning**
+**Agriculture & Environmental reseacher · Geospatial & climate analytics · Ecological modelling · Machine learning · Climate data science**
 
 I'm based in Brisbane, Australia. I build spatial models and climate datasets for applied problems in agriculture, biosecurity and environmental risk. My work has covered invasive-species risk modelling, high-resolution climate downscaling, agricultural weed management and socio-economic assessment.
 
